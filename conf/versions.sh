@@ -45,7 +45,7 @@ zlib_version="${zlib_version:-1.4}"
 # PHP extensions versions
 igbinary_version="3.2.16"
 mongodb_version="1.21.15"
-amqp_version="2.2.0"
+amqp_version="2.3.0"
 phpredis_version="6.3.0"
 apcu_version="5.1.28"
 newrelic_version="12.7.0.36"
