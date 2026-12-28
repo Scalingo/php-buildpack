@@ -9,9 +9,10 @@ readonly default_builtins_extensions_86=(
 	"tokenizer" "xml" "xmlreader" "xmlwriter" "xsl" "Zend OPcache" "zip" "zlib"
 )
 
-#readonly default_pecl_extensions_86=(
-#	"apcu" "mongodb" "redis"
-#)
+readonly default_pecl_extensions_86=(
+	"apcu"
+	#"mongodb" "redis"
+)
 
 readonly optional_builtin_extensions_86=(
 	"calendar" "ftp" "gettext" "gmp" "sodium" "tidy"
