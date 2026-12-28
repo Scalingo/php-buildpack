@@ -46,7 +46,7 @@ zlib_version="${zlib_version:-1.4}"
 igbinary_version="3.2.16"
 mongodb_version="1.21.15"
 amqp_version="2.3.0"
-phpredis_version="6.3.0"
+phpredis_version="6.4.0"
 apcu_version="5.2.0"
 newrelic_version="12.7.0.36"
 
