@@ -420,11 +420,11 @@ export LD_LIBRARY_PATH="/app/vendor/libonig:$LD_LIBRARY_PATH"
 # Fetch additional extensions
 status "Bundling platform default extensions"
 
-# apcu, phpredis and mongodb are not yet available for PHP 8.6:
-if [[ "$( php_api_version )" -lt "${PHP_MODULE_API_VERSIONS["8.6"]}" ]]; then
-	echo "       apcu"
-	fetch_package "$PHP_BASE_URL" "ext/$( php_api_version )/php-apcu" "/app/vendor/php" | indent
+echo "       apcu"
+fetch_package "$PHP_BASE_URL" "ext/$( php_api_version )/php-apcu" "/app/vendor/php" | indent
 
+# phpredis and mongodb are not yet available for PHP 8.6:
+if [[ "$( php_api_version )" -lt "${PHP_MODULE_API_VERSIONS["8.6"]}" ]]; then
 	echo "       phpredis"
 	fetch_package "$PHP_BASE_URL" "ext/$( php_api_version )/php-redis" "/app/vendor/php" | indent
 
