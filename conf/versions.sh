@@ -37,7 +37,7 @@ event_version="3.2.0"
 memcached_version="3.4.0"
 gmp_version="6.3.0"
 libtidy_version="5.8.0"
-sodium_version="1.0.22"
+sodium_version="1.0.23"
 webp_version="${webp_version:-1.6.0}" # Can be found here: https://storage.googleapis.com/downloads.webmproject.org/releases/webp/index.html
 # From https://zlib.net/
 zlib_version="${zlib_version:-1.4}"
